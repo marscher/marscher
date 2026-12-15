@@ -27,8 +27,9 @@ jobs:
           plugin_languages_limit: 10
           plugin_languages_analysis_timeout: 15
 
-          # Achievements
-          plugin_achievements: yes
+          # Achievements: disabled, the plugin queries Projects (classic),
+          # which GitHub's GraphQL API now rejects ("Unexpected error" in the SVG)
+          plugin_achievements: no
 
           # Streak
           plugin_followup: yes
